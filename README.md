@@ -8,6 +8,16 @@ Desktop application that simulates an NBA season through a Java Swing interface.
 
 ![Match simulation, statistics and game finances](docs/images/match-simulation.png)
 
+## My contribution
+
+My contribution to this team project focused on:
+
+- developing parts of the graphical user interface with Java Swing;
+- contributing to functional design discussions;
+- helping plan and prioritize the work needed to satisfy the assignment requirements and deadline.
+
+[Original team repository](https://github.com/karimhaddar0-cmyk/league)
+
 ## Features
 
 - Select and manage an NBA team
@@ -137,16 +147,6 @@ src/
 ├── resources/    # CSV league data and interface assets
 └── test/         # Automated tests
 ```
-
-## My contribution
-
-My contribution to this team project focused on:
-
-- developing parts of the graphical user interface with Java Swing;
-- contributing to functional design discussions;
-- helping plan and prioritize the work needed to satisfy the assignment requirements and deadline.
-
-The project was not developed individually. The fork relationship and Git history are intentionally preserved to credit the complete team.
 
 ## Academic context
 
